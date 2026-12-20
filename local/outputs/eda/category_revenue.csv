@@ -1,0 +1,7 @@
+product_category,clean_orders,clean_net_revenue_usd,avg_order_value_usd,total_units,total_orders,return_rate_pct
+Electronics,4350,1947064.94,447.6,7404,4823,9.58
+Home_Living,4364,1093074.48,250.48,7294,4871,10.16
+Footwear,4369,864246.73,197.81,7439,4851,9.73
+Apparel,4415,596314.9,135.07,7455,4917,9.97
+Beauty,4430,432555.49,97.64,7565,4895,9.23
+Accessories,4435,387465.87,87.37,7521,4943,9.99

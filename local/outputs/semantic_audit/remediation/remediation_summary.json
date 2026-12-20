@@ -1,0 +1,34 @@
+{
+  "stage": "Stage 7B — Targeted Remediation",
+  "date": "2026-12-20",
+  "cloud_cost_usd": 0.0,
+  "original_sql_modified": false,
+  "stage_1_to_4_and_6_outputs_modified": false,
+  "gaps_resolved": ["G-01", "G-03", "G-04", "G-06", "G-08", "G-09"],
+  "gaps_documented_open": ["G-02", "G-05", "G-07", "G-10", "G-11", "G-13", "G-14"],
+  "gaps_deferred_to_stage_8": ["G-12"],
+  "stage5_before_after": {
+    "latam_model_before": "Naive_LastValue",
+    "latam_model_after": "SimpleExpSmoothing (alpha=0.05)",
+    "latam_test_mae_before_usd": 1332.10,
+    "latam_test_mae_after_usd": 683.62,
+    "latam_test_wape_before_pct": 105.49,
+    "latam_test_wape_after_pct": 54.14,
+    "total_all_regions_30d_fc_usd": 420006.68,
+    "sum_4_regions_before_usd": 450613.74,
+    "sum_4_regions_after_usd": 442530.84,
+    "natural_gap_before_usd": 30607.06,
+    "natural_gap_after_usd": 22524.16,
+    "natural_gap_pct_after": 5.36,
+    "arbitrary_scaling_applied": false,
+    "regional_clean_orders_before": 29300,
+    "regional_clean_orders_after": 26363,
+    "category_clean_orders": 26363
+  },
+  "verification": {
+    "test_local_pipeline_py": "PASS (exit 0)",
+    "validate_project_py": "4/6 PASS, 2/6 FAIL (docs/BLOG_POST.md absent; Windows sandbox bash -n E_ACCESSDENIED)",
+    "zero_secret_scan": "PASS (77 files scanned, 0 violations)",
+    "canonical_revenue_reconciled_usd": 5320722.41
+  }
+}

@@ -1,0 +1,5 @@
+segment_id,customers,avg_ltv_usd,avg_orders,avg_recency_days,avg_return_pct,avg_tickets,avg_web_events_90d,churn_rate_pct,total_revenue_usd,segment_label,customer_share_pct,revenue_share_pct
+0,3002,562.72,3.36,109.7,4.5,0.18,8.5,16.7,1689272.94,Steady Core Shoppers,60.0,31.7
+1,405,194.9,2.37,138.1,67.8,0.36,5.7,43.7,78935.03,Dormant / Lapsing Shoppers,8.1,1.5
+2,1120,2923.33,14.84,21.1,8.3,0.22,12.1,2.1,3274124.57,High-Value Loyalists,22.4,61.5
+3,473,588.56,3.49,136.1,7.4,3.31,4.8,55.4,278389.87,Support-Friction / High-Risk,9.5,5.2

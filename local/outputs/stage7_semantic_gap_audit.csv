@@ -1,0 +1,6 @@
+table_name,column_name,data_type,raw_description,verified_meaning,risk_if_undocumented
+customers,cust_tier_cd,INTEGER,MISSING SEMANTIC DESCRIPTION,"Customer loyalty tier: 1 = Enterprise VIP, 2 = Gold, 3 = Standard (verified in generate_auraretail_data.py)","Agent/analyst may assume higher number = higher tier (3=VIP), inverting revenue & retention targeting!"
+customers,chnl_src_id,INTEGER,MISSING SEMANTIC DESCRIPTION,"Acquisition source code: 10 = Organic, 20 = Paid, 30 = Referral, 40 = Partner",Undocumented integer IDs may be treated as continuous numeric features instead of categorical codes.
+orders,rev_adj_flg,TEXT,MISSING SEMANTIC DESCRIPTION,Revenue adjustment flag: 'Y' = returned / adjusted / chargeback; 'N' = clean valid order,"Naive SUM(net_amount_usd) overstates revenue by $547,126.04 (+10.28%)."
+orders,net_amount_usd,REAL,MISSING SEMANTIC DESCRIPTION,"gross_amount_usd - discount_usd; contains 78 negative data-entry glitches & 34 bulk outliers > $3,000",Unfiltered averages and revenue totals get distorted by glitches and B2B spikes.
+external_policy,refund_policy.pdf,UNSTRUCTURED_DOC,NOT IN SQL DATABASE,External policy defining VIP exception eligibility (referenced in Prompt 6 / Stage 8),SQL-only agents cannot answer policy-dependent questions like 'eligible for refund exception'.

@@ -1,0 +1,356 @@
+{
+  "canonical_definitions": {
+    "clean_revenue_rule": "rev_adj_flg = 'N' AND net_amount_usd > 0",
+    "clean_orders_count": 26363,
+    "total_distinct_orders_raw": 29300,
+    "auto_selection_note": "Naive_LastValue kept as benchmark only; excluded from 30-day multi-step auto-selection. No arbitrary scaling applied between regional and total forecasts."
+  },
+  "hierarchical_consistency_unforced": {
+    "total_all_regions_30d_forecast_usd": 420006.68,
+    "sum_of_4_regional_30d_forecasts_usd": 442530.84,
+    "natural_gap_usd": 22524.16,
+    "natural_gap_pct": 5.36
+  },
+  "data_hygiene": {
+    "history_range": "2025-11-10 -> 2026-10-30",
+    "total_calendar_days": 355,
+    "duplicate_date_region_rows": 0,
+    "negative_revenue_rows": 0,
+    "null_values_raw": 0,
+    "missing_date_region_rows_filled_with_zero": 5,
+    "total_clean_net_revenue_usd": 5320722.41,
+    "spike_fence_total_daily_usd": 29539.96,
+    "total_daily_spike_days_count": 1
+  },
+  "chronological_split": {
+    "train": "2025-11-10 -> 2026-08-31 (295 days)",
+    "validation": "2026-09-01 -> 2026-09-30 (30 days, model selection only)",
+    "held_out_test": "2026-10-01 -> 2026-10-30 (30 days, untouched evaluation)",
+    "forecast_horizon": "2026-10-31 -> 2026-11-29 (30 days)"
+  },
+  "model_selection_summary": {
+    "TOTAL_ALL_REGIONS": {
+      "selected_by_val_rmse": "HoltDampedTrend",
+      "ses_alpha_tuned_on_val": 0.5,
+      "val_metrics": {
+        "mae_usd": 2741.44,
+        "rmse_usd": 3379.12,
+        "mape_pct": 18.1,
+        "mape_zero_days_skipped": 0,
+        "wape_pct": 17.34
+      },
+      "test_metrics": {
+        "mae_usd": 2757.94,
+        "rmse_usd": 3227.02,
+        "mape_pct": 21.29,
+        "mape_zero_days_skipped": 0,
+        "wape_pct": 19.73
+      },
+      "test_residual_std_usd": 2919.65,
+      "forecast_30d_total_usd": 420006.66,
+      "forecast_by_month": {
+        "2026-10": 13953.94,
+        "2026-11": 406052.73
+      }
+    },
+    "APAC": {
+      "selected_by_val_rmse": "HoltDampedTrend",
+      "ses_alpha_tuned_on_val": 0.5,
+      "val_metrics": {
+        "mae_usd": 899.03,
+        "rmse_usd": 1310.04,
+        "mape_pct": 32.11,
+        "mape_zero_days_skipped": 0,
+        "wape_pct": 30.08
+      },
+      "test_metrics": {
+        "mae_usd": 969.53,
+        "rmse_usd": 1176.39,
+        "mape_pct": 32.96,
+        "mape_zero_days_skipped": 0,
+        "wape_pct": 33.46
+      },
+      "test_residual_std_usd": 1020.84,
+      "forecast_30d_total_usd": 85331.14,
+      "forecast_by_month": {
+        "2026-10": 2839.41,
+        "2026-11": 82491.74
+      }
+    },
+    "Europe": {
+      "selected_by_val_rmse": "HoltDampedTrend",
+      "ses_alpha_tuned_on_val": 0.5,
+      "val_metrics": {
+        "mae_usd": 1156.76,
+        "rmse_usd": 1444.78,
+        "mape_pct": 29.28,
+        "mape_zero_days_skipped": 0,
+        "wape_pct": 26.47
+      },
+      "test_metrics": {
+        "mae_usd": 938.65,
+        "rmse_usd": 1105.56,
+        "mape_pct": 31.82,
+        "mape_zero_days_skipped": 0,
+        "wape_pct": 25.39
+      },
+      "test_residual_std_usd": 1024.8,
+      "forecast_30d_total_usd": 133356.5,
+      "forecast_by_month": {
+        "2026-10": 4393.03,
+        "2026-11": 128963.47
+      }
+    },
+    "LATAM": {
+      "selected_by_val_rmse": "SimpleExpSmoothing",
+      "ses_alpha_tuned_on_val": 0.05,
+      "val_metrics": {
+        "mae_usd": 695.18,
+        "rmse_usd": 1060.49,
+        "mape_pct": 40.72,
+        "mape_zero_days_skipped": 0,
+        "wape_pct": 36.43
+      },
+      "test_metrics": {
+        "mae_usd": 683.62,
+        "rmse_usd": 756.64,
+        "mape_pct": 77.85,
+        "mape_zero_days_skipped": 0,
+        "wape_pct": 54.14
+      },
+      "test_residual_std_usd": 533.11,
+      "forecast_30d_total_usd": 40345.88,
+      "forecast_by_month": {
+        "2026-10": 1344.86,
+        "2026-11": 39001.01
+      }
+    },
+    "North America": {
+      "selected_by_val_rmse": "RollingMean_28d",
+      "ses_alpha_tuned_on_val": 0.05,
+      "val_metrics": {
+        "mae_usd": 1251.88,
+        "rmse_usd": 1548.39,
+        "mape_pct": 22.08,
+        "mape_zero_days_skipped": 0,
+        "wape_pct": 19.13
+      },
+      "test_metrics": {
+        "mae_usd": 1861.44,
+        "rmse_usd": 2402.17,
+        "mape_pct": 33.72,
+        "mape_zero_days_skipped": 0,
+        "wape_pct": 30.41
+      },
+      "test_residual_std_usd": 2388.3,
+      "forecast_30d_total_usd": 183497.38,
+      "forecast_by_month": {
+        "2026-10": 6116.58,
+        "2026-11": 177380.8
+      }
+    }
+  },
+  "forecast_by_month_sum_of_regions": [
+    {
+      "forecast_month": "2026-10",
+      "sum_regional_forecasts_usd": 14693.88
+    },
+    {
+      "forecast_month": "2026-11",
+      "sum_regional_forecasts_usd": 427836.96
+    }
+  ],
+  "monthly_business_intelligence": [
+    {
+      "order_month": "2025-11",
+      "observed_days": 21,
+      "total_distinct_orders": 296,
+      "clean_net_revenue_usd": 39550.99,
+      "is_partial_month": true,
+      "mom_change_pct": NaN
+    },
+    {
+      "order_month": "2025-12",
+      "observed_days": 31,
+      "total_distinct_orders": 1730,
+      "clean_net_revenue_usd": 295264.0,
+      "is_partial_month": false,
+      "mom_change_pct": 646.54
+    },
+    {
+      "order_month": "2026-01",
+      "observed_days": 31,
+      "total_distinct_orders": 2943,
+      "clean_net_revenue_usd": 512697.7,
+      "is_partial_month": false,
+      "mom_change_pct": 73.64
+    },
+    {
+      "order_month": "2026-02",
+      "observed_days": 28,
+      "total_distinct_orders": 2500,
+      "clean_net_revenue_usd": 450381.13,
+      "is_partial_month": false,
+      "mom_change_pct": -12.15
+    },
+    {
+      "order_month": "2026-03",
+      "observed_days": 31,
+      "total_distinct_orders": 2891,
+      "clean_net_revenue_usd": 527664.31,
+      "is_partial_month": false,
+      "mom_change_pct": 17.16
+    },
+    {
+      "order_month": "2026-04",
+      "observed_days": 30,
+      "total_distinct_orders": 2729,
+      "clean_net_revenue_usd": 489244.96,
+      "is_partial_month": false,
+      "mom_change_pct": -7.28
+    },
+    {
+      "order_month": "2026-05",
+      "observed_days": 31,
+      "total_distinct_orders": 2810,
+      "clean_net_revenue_usd": 510656.47,
+      "is_partial_month": false,
+      "mom_change_pct": 4.38
+    },
+    {
+      "order_month": "2026-06",
+      "observed_days": 30,
+      "total_distinct_orders": 2814,
+      "clean_net_revenue_usd": 542638.26,
+      "is_partial_month": false,
+      "mom_change_pct": 6.26
+    },
+    {
+      "order_month": "2026-07",
+      "observed_days": 31,
+      "total_distinct_orders": 2834,
+      "clean_net_revenue_usd": 511825.53,
+      "is_partial_month": false,
+      "mom_change_pct": -5.68
+    },
+    {
+      "order_month": "2026-08",
+      "observed_days": 31,
+      "total_distinct_orders": 2823,
+      "clean_net_revenue_usd": 547181.26,
+      "is_partial_month": false,
+      "mom_change_pct": 6.91
+    },
+    {
+      "order_month": "2026-09",
+      "observed_days": 30,
+      "total_distinct_orders": 2582,
+      "clean_net_revenue_usd": 474292.89,
+      "is_partial_month": false,
+      "mom_change_pct": -13.32
+    },
+    {
+      "order_month": "2026-10",
+      "observed_days": 30,
+      "total_distinct_orders": 2348,
+      "clean_net_revenue_usd": 419324.91,
+      "is_partial_month": true,
+      "mom_change_pct": -11.59
+    }
+  ],
+  "regional_contribution": [
+    {
+      "region": "North America",
+      "clean_orders": 10788,
+      "clean_net_revenue_usd": 2184521.99,
+      "total_distinct_orders": 12048,
+      "zero_revenue_days": 0,
+      "revenue_share_pct": 41.06
+    },
+    {
+      "region": "Europe",
+      "clean_orders": 7375,
+      "clean_net_revenue_usd": 1473235.06,
+      "total_distinct_orders": 8169,
+      "zero_revenue_days": 2,
+      "revenue_share_pct": 27.69
+    },
+    {
+      "region": "APAC",
+      "clean_orders": 5302,
+      "clean_net_revenue_usd": 1075378.0,
+      "total_distinct_orders": 5885,
+      "zero_revenue_days": 0,
+      "revenue_share_pct": 20.21
+    },
+    {
+      "region": "LATAM",
+      "clean_orders": 2898,
+      "clean_net_revenue_usd": 587587.36,
+      "total_distinct_orders": 3198,
+      "zero_revenue_days": 7,
+      "revenue_share_pct": 11.04
+    }
+  ],
+  "category_contribution": [
+    {
+      "product_category": "Electronics",
+      "clean_orders": 4350,
+      "clean_net_revenue_usd": 1947064.94,
+      "avg_order_value_usd": 447.6,
+      "revenue_share_pct": 36.59
+    },
+    {
+      "product_category": "Home_Living",
+      "clean_orders": 4364,
+      "clean_net_revenue_usd": 1093074.48,
+      "avg_order_value_usd": 250.48,
+      "revenue_share_pct": 20.54
+    },
+    {
+      "product_category": "Footwear",
+      "clean_orders": 4369,
+      "clean_net_revenue_usd": 864246.73,
+      "avg_order_value_usd": 197.81,
+      "revenue_share_pct": 16.24
+    },
+    {
+      "product_category": "Apparel",
+      "clean_orders": 4415,
+      "clean_net_revenue_usd": 596314.9,
+      "avg_order_value_usd": 135.07,
+      "revenue_share_pct": 11.21
+    },
+    {
+      "product_category": "Beauty",
+      "clean_orders": 4430,
+      "clean_net_revenue_usd": 432555.49,
+      "avg_order_value_usd": 97.64,
+      "revenue_share_pct": 8.13
+    },
+    {
+      "product_category": "Accessories",
+      "clean_orders": 4435,
+      "clean_net_revenue_usd": 387465.87,
+      "avg_order_value_usd": 87.37,
+      "revenue_share_pct": 7.28
+    }
+  ],
+  "day_of_week_avg_total_revenue_usd": {
+    "Monday": 15238.76,
+    "Tuesday": 15224.7,
+    "Wednesday": 15298.43,
+    "Thursday": 14964.2,
+    "Friday": 14831.57,
+    "Saturday": 14564.4,
+    "Sunday": 14781.24
+  },
+  "charts": [
+    "01_historical_daily_revenue.png",
+    "02_monthly_revenue_trend.png",
+    "03_actual_vs_predicted_test.png",
+    "04_forecast_with_intervals.png",
+    "05_regional_revenue_contribution.png",
+    "06_category_revenue_contribution.png"
+  ]
+}

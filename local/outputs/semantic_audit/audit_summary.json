@@ -1,0 +1,58 @@
+{
+  "audit_type": "Stage 7 Semantic Gap Audit (READ-ONLY — NO FIXES IMPLEMENTED)",
+  "audit_date": "2026-12-20",
+  "python_version": "3.10.11",
+  "numpy_version_installed": "2.2.6",
+  "cloud_cost_usd": 0.0,
+  "requirements_summary": {
+    "total_requirements_examined": 13,
+    "fully_equivalent": 3,
+    "partially_equivalent": 9,
+    "not_implemented": 1,
+    "not_equivalent": 0
+  },
+  "gap_counts_by_severity": {
+    "CRITICAL": 0,
+    "HIGH": 3,
+    "MEDIUM": 6,
+    "LOW": 5,
+    "total_gaps": 14
+  },
+  "test_results": {
+    "tests_test_local_pipeline_py": "PASS (exit 0 — covers earlier prototype outputs)",
+    "tests_validate_project_py_overall": "FAIL (exit 1 — 4/6 sub-checks PASS, 2/6 FAIL)",
+    "validate_project_subchecks": {
+      "check_data_generator": "PASS",
+      "check_notebook": "PASS",
+      "check_sql_files": "PASS",
+      "check_zero_secrets": "PASS (69 files)",
+      "check_images_and_docs": "FAIL (docs/BLOG_POST.md absent in checkout)",
+      "check_shell_scripts": "FAIL (bash -n returns Bash/E_ACCESSDENIED in Windows sandbox)"
+    }
+  },
+  "reproducibility_checks": {
+    "total": 15,
+    "pass": 12,
+    "partial": 1,
+    "fail": 2
+  },
+  "verified_cross_stage_numbers": {
+    "raw_orders": 29300,
+    "strictly_clean_orders": 26363,
+    "clean_revenue_reconciled_usd": 5320722.41,
+    "naive_revenue_usd": 5867848.45,
+    "naive_overstatement_usd": 547126.04,
+    "naive_overstatement_pct": 10.28,
+    "stage4_canonical_test_roc_auc": 0.8747,
+    "stage4_canonical_tuned_f1": 0.6927,
+    "stage5_total_30d_forecast_usd": 420006.68,
+    "stage5_sum_4_regions_30d_forecast_usd": 450613.74,
+    "stage5_hierarchical_diff_usd": 30607.06,
+    "stage5_hierarchical_diff_pct": 7.29,
+    "stage5_latam_test_wape_pct": 105.49,
+    "stage6_canonical_space": "PCA_5D",
+    "stage6_canonical_k": 3,
+    "stage6_canonical_silhouette": 0.3007
+  },
+  "overall_readiness": "PORTFOLIO-READY WITH MINOR REMEDIATION (0 CRITICAL gaps; 3 HIGH items are forecast reconciliation/LATAM model guard, canonical runner/test alignment, and expected cloud-only exclusions due to expired credits)."
+}

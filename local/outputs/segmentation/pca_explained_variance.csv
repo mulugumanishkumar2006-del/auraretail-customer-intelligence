@@ -1,0 +1,10 @@
+component,explained_variance_ratio,explained_variance_pct,cumulative_variance_pct
+PC1,0.4059,40.59,40.59
+PC2,0.153,15.3,55.89
+PC3,0.1291,12.91,68.8
+PC4,0.1047,10.47,79.27
+PC5,0.0984,9.84,89.11
+PC6,0.0502,5.02,94.13
+PC7,0.0445,4.45,98.58
+PC8,0.0094,0.94,99.52
+PC9,0.0048,0.48,100.0

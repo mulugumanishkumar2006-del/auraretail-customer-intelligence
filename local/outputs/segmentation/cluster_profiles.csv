@@ -1,0 +1,4 @@
+cluster_id,customers,avg_ltv_usd,median_ltv_usd,total_revenue_usd,avg_orders,avg_order_value_usd,avg_distinct_categories,avg_recency_days,avg_return_pct,avg_web_events_90d,avg_session_sec_90d,avg_tickets,avg_csat_score,descriptive_churn_rate_pct,customer_share_pct,revenue_share_pct,segment_label
+0,2250,1973.88,1501.94,4441231.49,10.42,214.34,4.64,35.3,9.4,10.96,241.1,0.3,3.52,3.87,45.0,83.47,High-Value Loyal Customers
+1,2423,349.34,246.37,846460.21,2.18,175.82,1.78,142.4,3.33,7.01,197.2,0.67,3.34,29.3,48.46,15.91,Low-Engagement Customers
+2,327,101.01,40.01,33030.71,1.78,192.37,1.58,149.1,75.31,6.04,185.8,0.57,3.31,51.38,6.54,0.62,High-Return Lapsing Customers

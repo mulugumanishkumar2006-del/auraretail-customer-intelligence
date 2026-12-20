@@ -1,0 +1,570 @@
+{
+  "data_quality": {
+    "customers": {
+      "rows": 5000,
+      "cols": 11,
+      "duplicate_pk": 0,
+      "duplicate_full_rows": 0,
+      "null_columns": {
+        "age_band": 194,
+        "last_campaign_id": 2132
+      }
+    },
+    "orders": {
+      "rows": 29300,
+      "cols": 13,
+      "duplicate_pk": 0,
+      "duplicate_full_rows": 0,
+      "null_columns": {}
+    },
+    "support_tickets": {
+      "rows": 2493,
+      "cols": 8,
+      "duplicate_pk": 0,
+      "duplicate_full_rows": 0,
+      "null_columns": {
+        "csat_score": 154
+      }
+    },
+    "web_events": {
+      "rows": 43614,
+      "cols": 8,
+      "duplicate_pk": 0,
+      "duplicate_full_rows": 0,
+      "null_columns": {}
+    },
+    "marketing_campaigns": {
+      "rows": 6,
+      "cols": 8,
+      "duplicate_pk": 0,
+      "duplicate_full_rows": 0,
+      "null_columns": {}
+    }
+  },
+  "order_anomalies": {
+    "total_orders": 29300,
+    "clean_orders_count": 26363,
+    "clean_net_revenue_usd": 5320722.41,
+    "adjusted_rev_adj_flg_Y_count": 2865,
+    "adjusted_pct": 9.78,
+    "adjusted_net_sum_usd": 560871.23,
+    "negative_orders_count": 78,
+    "negative_pct": 0.27,
+    "negative_sum_usd": -16718.52,
+    "negative_min_usd": -990.84,
+    "both_neg_and_adj_count": 6,
+    "positive_q1_usd": 75.22,
+    "positive_median_usd": 133.98,
+    "positive_q3_usd": 241.66,
+    "iqr_upper_fence_usd": 491.31,
+    "iqr_outlier_count": 2080,
+    "orders_gt_3000_count": 34,
+    "orders_ge_5000_count": 12,
+    "max_order_usd": 12829.09
+  },
+  "churn_distribution": {
+    "active_0": 4035,
+    "churned_1": 965,
+    "churn_rate_pct": 19.3
+  },
+  "age_band_summary": [
+    {
+      "age_band": "18-24",
+      "customers": 987,
+      "avg_ltv_usd": 1134.86,
+      "churn_rate_pct": 20.47
+    },
+    {
+      "age_band": "25-34",
+      "customers": 964,
+      "avg_ltv_usd": 1005.9,
+      "churn_rate_pct": 18.05
+    },
+    {
+      "age_band": "35-44",
+      "customers": 905,
+      "avg_ltv_usd": 1031.47,
+      "churn_rate_pct": 19.23
+    },
+    {
+      "age_band": "45-54",
+      "customers": 963,
+      "avg_ltv_usd": 1118.0,
+      "churn_rate_pct": 18.9
+    },
+    {
+      "age_band": "55+",
+      "customers": 987,
+      "avg_ltv_usd": 1046.99,
+      "churn_rate_pct": 19.96
+    },
+    {
+      "age_band": "Unknown",
+      "customers": 194,
+      "avg_ltv_usd": 966.14,
+      "churn_rate_pct": 18.56
+    }
+  ],
+  "tier_summary": [
+    {
+      "cust_tier_cd": "1",
+      "customers": 943,
+      "avg_ltv_usd": 1694.74,
+      "total_revenue_usd": 1598144.36,
+      "avg_orders": 7.01,
+      "avg_return_pct": 8.12,
+      "churn_rate_pct": 12.09
+    },
+    {
+      "cust_tier_cd": "2",
+      "customers": 1667,
+      "avg_ltv_usd": 1080.24,
+      "total_revenue_usd": 1800764.33,
+      "avg_orders": 5.88,
+      "avg_return_pct": 10.8,
+      "churn_rate_pct": 17.1
+    },
+    {
+      "cust_tier_cd": "3",
+      "customers": 2390,
+      "avg_ltv_usd": 804.11,
+      "total_revenue_usd": 1921813.72,
+      "avg_orders": 5.39,
+      "avg_return_pct": 11.78,
+      "churn_rate_pct": 23.68
+    }
+  ],
+  "channel_summary": [
+    {
+      "primary_channel": "WEB",
+      "customers": 2029,
+      "avg_ltv_usd": 1070.9,
+      "churn_rate_pct": 19.57
+    },
+    {
+      "primary_channel": "MOBILE_APP",
+      "customers": 1684,
+      "avg_ltv_usd": 1045.97,
+      "churn_rate_pct": 18.71
+    },
+    {
+      "primary_channel": "STORE_POS",
+      "customers": 773,
+      "avg_ltv_usd": 1123.63,
+      "churn_rate_pct": 19.28
+    },
+    {
+      "primary_channel": "PARTNER_MKT",
+      "customers": 514,
+      "avg_ltv_usd": 1007.55,
+      "churn_rate_pct": 20.23
+    }
+  ],
+  "email_opt_in_summary": [
+    {
+      "email_opt_in": 0,
+      "customers": 1412,
+      "churn_rate_pct": 21.18
+    },
+    {
+      "email_opt_in": 1,
+      "customers": 3588,
+      "churn_rate_pct": 18.56
+    }
+  ],
+  "regional_revenue": [
+    {
+      "region": "North America",
+      "clean_orders": 10788,
+      "clean_net_revenue_usd": 2184521.99,
+      "avg_order_value_usd": 202.5
+    },
+    {
+      "region": "Europe",
+      "clean_orders": 7375,
+      "clean_net_revenue_usd": 1473235.06,
+      "avg_order_value_usd": 199.76
+    },
+    {
+      "region": "APAC",
+      "clean_orders": 5302,
+      "clean_net_revenue_usd": 1075378.0,
+      "avg_order_value_usd": 202.82
+    },
+    {
+      "region": "LATAM",
+      "clean_orders": 2898,
+      "clean_net_revenue_usd": 587587.36,
+      "avg_order_value_usd": 202.76
+    }
+  ],
+  "category_revenue": [
+    {
+      "product_category": "Electronics",
+      "clean_orders": 4350,
+      "clean_net_revenue_usd": 1947064.94,
+      "avg_order_value_usd": 447.6,
+      "total_units": 7404,
+      "total_orders": 4823,
+      "return_rate_pct": 9.58
+    },
+    {
+      "product_category": "Home_Living",
+      "clean_orders": 4364,
+      "clean_net_revenue_usd": 1093074.48,
+      "avg_order_value_usd": 250.48,
+      "total_units": 7294,
+      "total_orders": 4871,
+      "return_rate_pct": 10.16
+    },
+    {
+      "product_category": "Footwear",
+      "clean_orders": 4369,
+      "clean_net_revenue_usd": 864246.73,
+      "avg_order_value_usd": 197.81,
+      "total_units": 7439,
+      "total_orders": 4851,
+      "return_rate_pct": 9.73
+    },
+    {
+      "product_category": "Apparel",
+      "clean_orders": 4415,
+      "clean_net_revenue_usd": 596314.9,
+      "avg_order_value_usd": 135.07,
+      "total_units": 7455,
+      "total_orders": 4917,
+      "return_rate_pct": 9.97
+    },
+    {
+      "product_category": "Beauty",
+      "clean_orders": 4430,
+      "clean_net_revenue_usd": 432555.49,
+      "avg_order_value_usd": 97.64,
+      "total_units": 7565,
+      "total_orders": 4895,
+      "return_rate_pct": 9.23
+    },
+    {
+      "product_category": "Accessories",
+      "clean_orders": 4435,
+      "clean_net_revenue_usd": 387465.87,
+      "avg_order_value_usd": 87.37,
+      "total_units": 7521,
+      "total_orders": 4943,
+      "return_rate_pct": 9.99
+    }
+  ],
+  "monthly_revenue": [
+    {
+      "order_month": "2025-11",
+      "clean_orders": 246,
+      "clean_net_revenue_usd": 39550.99
+    },
+    {
+      "order_month": "2025-12",
+      "clean_orders": 1539,
+      "clean_net_revenue_usd": 295264.0
+    },
+    {
+      "order_month": "2026-01",
+      "clean_orders": 2637,
+      "clean_net_revenue_usd": 512697.7
+    },
+    {
+      "order_month": "2026-02",
+      "clean_orders": 2251,
+      "clean_net_revenue_usd": 450381.13
+    },
+    {
+      "order_month": "2026-03",
+      "clean_orders": 2625,
+      "clean_net_revenue_usd": 527664.31
+    },
+    {
+      "order_month": "2026-04",
+      "clean_orders": 2444,
+      "clean_net_revenue_usd": 489244.96
+    },
+    {
+      "order_month": "2026-05",
+      "clean_orders": 2517,
+      "clean_net_revenue_usd": 510656.47
+    },
+    {
+      "order_month": "2026-06",
+      "clean_orders": 2548,
+      "clean_net_revenue_usd": 542638.26
+    },
+    {
+      "order_month": "2026-07",
+      "clean_orders": 2532,
+      "clean_net_revenue_usd": 511825.53
+    },
+    {
+      "order_month": "2026-08",
+      "clean_orders": 2537,
+      "clean_net_revenue_usd": 547181.26
+    },
+    {
+      "order_month": "2026-09",
+      "clean_orders": 2344,
+      "clean_net_revenue_usd": 474292.89
+    },
+    {
+      "order_month": "2026-10",
+      "clean_orders": 2143,
+      "clean_net_revenue_usd": 419324.91
+    }
+  ],
+  "ticket_category_summary": [
+    {
+      "issue_category": "Billing_Dispute",
+      "tickets": 538,
+      "escalation_rate_pct": 37.73,
+      "avg_resolution_hours": 31.35,
+      "avg_csat": 2.99
+    },
+    {
+      "issue_category": "Refund_Delay",
+      "tickets": 504,
+      "escalation_rate_pct": 35.32,
+      "avg_resolution_hours": 30.29,
+      "avg_csat": 3.02
+    },
+    {
+      "issue_category": "Damaged_Item",
+      "tickets": 498,
+      "escalation_rate_pct": 37.55,
+      "avg_resolution_hours": 30.68,
+      "avg_csat": 2.98
+    },
+    {
+      "issue_category": "Delivery_Lost",
+      "tickets": 495,
+      "escalation_rate_pct": 36.77,
+      "avg_resolution_hours": 31.96,
+      "avg_csat": 2.96
+    },
+    {
+      "issue_category": "Sizing_Exchange",
+      "tickets": 458,
+      "escalation_rate_pct": 37.77,
+      "avg_resolution_hours": 32.69,
+      "avg_csat": 2.89
+    }
+  ],
+  "csat_by_escalation": [
+    {
+      "is_escalated": 0,
+      "tickets": 1570,
+      "avg_resolution_hours": 24.4,
+      "avg_csat": 3.58,
+      "null_csat": 95
+    },
+    {
+      "is_escalated": 1,
+      "tickets": 923,
+      "avg_resolution_hours": 43.22,
+      "avg_csat": 1.93,
+      "null_csat": 59
+    }
+  ],
+  "churn_by_ticket_presence": [
+    {
+      "has_ticket": "Has Tickets",
+      "customers": 1209,
+      "churn_rate_pct": 35.81
+    },
+    {
+      "has_ticket": "No Tickets",
+      "customers": 3791,
+      "churn_rate_pct": 14.03
+    }
+  ],
+  "web_event_types": [
+    {
+      "event_type": "page_view",
+      "events": 14887,
+      "avg_session_sec": 239.9,
+      "share_pct": 34.13
+    },
+    {
+      "event_type": "product_view",
+      "events": 12111,
+      "avg_session_sec": 237.8,
+      "share_pct": 27.77
+    },
+    {
+      "event_type": "add_to_cart",
+      "events": 6190,
+      "avg_session_sec": 239.7,
+      "share_pct": 14.19
+    },
+    {
+      "event_type": "search",
+      "events": 4327,
+      "avg_session_sec": 237.5,
+      "share_pct": 9.92
+    },
+    {
+      "event_type": "checkout_start",
+      "events": 3519,
+      "avg_session_sec": 238.3,
+      "share_pct": 8.07
+    },
+    {
+      "event_type": "wishlist_add",
+      "events": 2580,
+      "avg_session_sec": 240.5,
+      "share_pct": 5.92
+    }
+  ],
+  "web_devices": [
+    {
+      "device_type": "mobile",
+      "events": 25246,
+      "share_pct": 57.89,
+      "avg_session_sec": 240.1
+    },
+    {
+      "device_type": "desktop",
+      "events": 14970,
+      "share_pct": 34.32,
+      "avg_session_sec": 236.9
+    },
+    {
+      "device_type": "tablet",
+      "events": 3398,
+      "share_pct": 7.79,
+      "avg_session_sec": 239.4
+    }
+  ],
+  "web_engagement_by_churn": [
+    {
+      "churned": 0,
+      "avg_web_events_90d": 9.42,
+      "avg_add_to_cart_90d": 1.35,
+      "avg_checkout_starts_90d": 0.76,
+      "avg_session_sec_90d": 223.3
+    },
+    {
+      "churned": 1,
+      "avg_web_events_90d": 5.8,
+      "avg_add_to_cart_90d": 0.79,
+      "avg_checkout_starts_90d": 0.48,
+      "avg_session_sec_90d": 186.8
+    }
+  ],
+  "campaign_merge_audit": {
+    "join_key": "customers.last_campaign_id (NONE when NULL) = sample_marketing_campaigns.campaign_id",
+    "rows_after_left_join": 5000,
+    "customers_attributed": 2868,
+    "customers_missing_campaign_attr": 2132,
+    "missing_campaign_attr_pct": 42.64,
+    "unmatched_non_null_campaign_ids": [],
+    "unused_campaign_ids_in_csv": [],
+    "target_tier_exact_alignment_pct": 32.5,
+    "churn_rate_with_campaign_pct": 18.31,
+    "churn_rate_without_campaign_pct": 20.64,
+    "campaigns": [
+      {
+        "campaign_id": "CMP-001",
+        "campaign_name": "Spring_VIP_Winback",
+        "channel": "Email",
+        "target_tier_cd": 1.0,
+        "discount_pct": 15.0,
+        "spend_usd": 48000.0,
+        "customers": 495,
+        "churn_rate_pct": 17.17,
+        "avg_ltv_usd": 1058.62,
+        "total_customer_revenue_usd": 524019.31,
+        "revenue_per_spend_ratio": 10.92
+      },
+      {
+        "campaign_id": "CMP-002",
+        "campaign_name": "App_Push_Flash20",
+        "channel": "Mobile_Push",
+        "target_tier_cd": 2.0,
+        "discount_pct": 20.0,
+        "spend_usd": 62000.0,
+        "customers": 445,
+        "churn_rate_pct": 20.45,
+        "avg_ltv_usd": 958.35,
+        "total_customer_revenue_usd": 426465.74,
+        "revenue_per_spend_ratio": 6.88
+      },
+      {
+        "campaign_id": "CMP-003",
+        "campaign_name": "Summer_Loyalty_Boost",
+        "channel": "Omnichannel",
+        "target_tier_cd": 1.0,
+        "discount_pct": 10.0,
+        "spend_usd": 95000.0,
+        "customers": 479,
+        "churn_rate_pct": 17.95,
+        "avg_ltv_usd": 1108.4,
+        "total_customer_revenue_usd": 530922.41,
+        "revenue_per_spend_ratio": 5.59
+      },
+      {
+        "campaign_id": "CMP-004",
+        "campaign_name": "BackToSchool_Bundle",
+        "channel": "Paid_Social",
+        "target_tier_cd": 3.0,
+        "discount_pct": 12.5,
+        "spend_usd": 74000.0,
+        "customers": 472,
+        "churn_rate_pct": 15.68,
+        "avg_ltv_usd": 1010.27,
+        "total_customer_revenue_usd": 476849.26,
+        "revenue_per_spend_ratio": 6.44
+      },
+      {
+        "campaign_id": "CMP-005",
+        "campaign_name": "Q4_Early_Retention",
+        "channel": "Email",
+        "target_tier_cd": 2.0,
+        "discount_pct": 18.0,
+        "spend_usd": 81000.0,
+        "customers": 491,
+        "churn_rate_pct": 17.31,
+        "avg_ltv_usd": 1080.41,
+        "total_customer_revenue_usd": 530480.51,
+        "revenue_per_spend_ratio": 6.55
+      },
+      {
+        "campaign_id": "CMP-006",
+        "campaign_name": "Dormant_Cart_Rescue",
+        "channel": "SMS",
+        "target_tier_cd": 3.0,
+        "discount_pct": 25.0,
+        "spend_usd": 39000.0,
+        "customers": 486,
+        "churn_rate_pct": 21.4,
+        "avg_ltv_usd": 1138.7,
+        "total_customer_revenue_usd": 553408.19,
+        "revenue_per_spend_ratio": 14.19
+      }
+    ]
+  },
+  "top_10_churn_correlations": {
+    "recency_days": 0.5354,
+    "escalated_tickets": 0.3593,
+    "distinct_categories": -0.3319,
+    "total_tickets": 0.3261,
+    "avg_resolution_hours": 0.3009,
+    "avg_csat_score": -0.2934,
+    "web_events_90d": -0.2755,
+    "total_orders": -0.2743,
+    "net_lifetime_spend_usd": -0.2602,
+    "avg_session_sec_90d": -0.2238
+  },
+  "charts": [
+    "01_demographics_tiers_churn.png",
+    "02_revenue_region_category_trend.png",
+    "03_orders_outliers_glitches.png",
+    "04_support_tickets_csat.png",
+    "05_web_engagement_patterns.png",
+    "06_marketing_campaign_merge.png"
+  ]
+}

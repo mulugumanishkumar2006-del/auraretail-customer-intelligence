@@ -1,0 +1,6 @@
+issue_category,tickets,escalation_rate_pct,avg_resolution_hours,avg_csat
+Billing_Dispute,538,37.73,31.35,2.99
+Refund_Delay,504,35.32,30.29,3.02
+Damaged_Item,498,37.55,30.68,2.98
+Delivery_Lost,495,36.77,31.96,2.96
+Sizing_Exchange,458,37.77,32.69,2.89

@@ -1,0 +1,9 @@
+# Local ($0) AuraRetail Pipeline Dependencies (Python 3.10.11 verified)
+# Keeps local execution lightweight without installing Google Cloud packages.
+# Note: Original repo requirements.txt is preserved verbatim for GCP cloud runs.
+pandas==2.3.3
+numpy==2.2.6
+matplotlib==3.10.8
+seaborn==0.13.2
+scikit-learn==1.7.2
+joblib==1.5.3

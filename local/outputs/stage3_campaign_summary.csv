@@ -1,0 +1,7 @@
+campaign_id,campaign_name,channel,spend_usd,discount_pct,customers,churn_rate_pct,avg_ltv_usd,total_customer_revenue_usd,revenue_per_spend_ratio
+CMP-001,Spring_VIP_Winback,Email,48000.0,15.0,495,17.17,1058.62,524019.31,10.92
+CMP-002,App_Push_Flash20,Mobile_Push,62000.0,20.0,445,20.45,958.35,426465.74,6.88
+CMP-003,Summer_Loyalty_Boost,Omnichannel,95000.0,10.0,479,17.95,1108.4,530922.41,5.59
+CMP-004,BackToSchool_Bundle,Paid_Social,74000.0,12.5,472,15.68,1010.27,476849.26,6.44
+CMP-005,Q4_Early_Retention,Email,81000.0,18.0,491,17.31,1080.41,530480.51,6.55
+CMP-006,Dormant_Cart_Rescue,SMS,39000.0,25.0,486,21.4,1138.7,553408.19,14.19

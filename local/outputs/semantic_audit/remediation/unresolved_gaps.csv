@@ -1,0 +1,9 @@
+gap_id,severity,status,reason_kept_open_or_deferred
+G-02,HIGH,OPEN (Expected Cloud Limitation),"Workshop GCP credits expired; BigQuery Data Canvas, Gemini DSA UI, BigFrames 2.0, BQML, and Managed Spark 4.0 cannot be executed locally without billing. Original infra/, sql/, and notebooks/ are preserved untouched."
+G-05,MEDIUM,OPEN (Documented Data Limitation),"Dataset churned label is a snapshot at 2026-10-31 with no churn_date column; web_events runs through 2026-10-31T23:59:12. Already mitigated via documented 17-feature ablation (ROC-AUC 0.8198). No synthetic future labels fabricated."
+G-07,MEDIUM,OPEN (Checkout / Sandbox Limitation),"Original tests/validate_project.py fails 2/6 checks: (1) docs/BLOG_POST.md is genuinely absent from this repo checkout (not fabricated); (2) bash -n returns Bash/E_ACCESSDENIED in Windows sandbox (Linux/Cloud Shell environment needed)."
+G-10,LOW,OPEN (Optional Package),"shap is not installed locally; per zero-unnecessary-installs rule, single-feature baseline masking remains clearly documented as an approximation to exact Shapley values."
+G-11,LOW,OPEN (Optional Package / Data Limit),"statsmodels is not installed locally and 355 days (~1 year) is too short for annual seasonality; pure-NumPy Exponential Smoothing & Ridge baselines remain documented."
+G-12,LOW,DEFERRED TO STAGE 8,"docs/LOCAL_IMPLEMENTATION_REPORT.md will be finalized in Stage 8 with all canonical Stage 1-7B metrics in one clean executive report."
+G-13,LOW,OPEN (Synthetic Data Trait),"Marketing campaign assignment aligns with target_tier_cd 32.50% of the time; observational churn difference is not causal proof. Already disclosed in EDA_REPORT.md."
+G-14,LOW,OPEN (Original Docstring Minor Drift),"data/generate_auraretail_data.py docstring cites ~21% churn and IMPLEMENTATION_GUIDE.md cites ~21-24%; actual seed=42 produces 19.3% (matching SKILL.md). Original files left untouched."
